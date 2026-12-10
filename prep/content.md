@@ -61,4 +61,4 @@ Topic: **architechtural engineering/drawing**
 * Has lines going to all major stadiums in New York and Jersey City.
 * Train cars include emergency brakes/ ride stoppers that pull the train automatically and safely pull the train out of the air and onto a safe landing platform.
 * All train stations are at ground level.
-* All train cars feature accessible seating and cameras to ensure rider safety. 
+* All train cars feature accessible seating and cameras to ensure rider safety.
