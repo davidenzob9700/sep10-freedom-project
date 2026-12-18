@@ -1,6 +1,9 @@
 # Entry 3
 ##### 12/17/26
 
+### Possible Future Technology
+
+For the Part B of my FP content, I leaned more in the Civil Engineering aspect. Rapid Transit nowadays is 
 
 Fully accessible
 Features train cars with led and FIND displays for stop and travel information.
