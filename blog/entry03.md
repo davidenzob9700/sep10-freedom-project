@@ -3,6 +3,7 @@
 
 ### Possible Future Technology
 
+##### Context
 For the Part B of my FP content, I leaned more into the Civil Engineering aspect. The problem is this; Rapid Transit nowadays is very cluttered and limited. Trains are restricted to the tracks they operate on, and if a train breaks down or has problems up ahead, trains have to wait until the track is cleared. This is the problems with subway systems nowadays. Train delays impact waiting times and causes packed trains and unhappy riders. To add on, many stations in the NYC subway are inaccessible to disabled riders. That's why I am creating a new solution; a solution that will launch the future of rapid transit.
 
 ##### The Solution
