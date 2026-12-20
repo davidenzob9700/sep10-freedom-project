@@ -18,8 +18,7 @@ For the train cars themselves, the advantages are as follows;
 * Train cars are decked out with sustainable hover technology.
 * Provides a sustainable way of travel.
 * Train cars include emergency brakes/ ride stoppers that pull the train automatically and safely pull the train out of the air and onto a safe landing platform.
-
-All train cars feature accessible seating and cameras to ensure rider safety.
+* All train cars feature accessible seating and cameras to ensure rider safety.
 
 [Previous](entry02.md) | [Next](entry04.md)
 
